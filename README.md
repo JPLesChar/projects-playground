@@ -1,2 +1,2 @@
-# the-beginners-playground
+# projects-playground
 Learning, building, breaking, and fixing things on the web.
