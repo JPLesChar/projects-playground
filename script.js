@@ -1,6 +1,6 @@
-const darkModeBtn = document.querySelector("#darkModeBtn");
+const themeButton = document.querySelector("#theme-button");
 
-darkModeBtn.addEventListener("click", function () {
+themeButton.addEventListener("click", function () {
   document.body.classList.toggle("dark-mode");
 });
 
