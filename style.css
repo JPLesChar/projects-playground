@@ -53,7 +53,9 @@ body {
 h1 {
   text-align: center;
 
-  color: var(--azure);
+  color: var(--sinople);
+
+  font-family: Pacifico, cursive;
 
   font-size: 2rem;
 
